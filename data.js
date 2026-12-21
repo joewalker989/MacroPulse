@@ -10,10 +10,10 @@
   function valid(x,training){
     try{return object(x)&&object(x.settings)&&['cal','p','c','f','goal'].every(k=>number(x.settings[k]))&&number(x.weight)&&
       Array.isArray(x.meals)&&x.meals.every(m=>object(m)&&text(m.id)&&date(m.date)&&text(m.name)&&(m.eatenAt===undefined||MealTime.valid(m.eatenAt))&&['cal','p','c','f'].every(k=>number(m[k])))&&
-      Array.isArray(x.workouts)&&x.workouts.every(w=>object(w)&&text(w.id)&&date(w.date)&&text(w.exercise)&&['sets','reps','weight','duration','cal'].every(k=>number(w[k])))&&
+      Array.isArray(x.workouts)&&x.workouts.every(w=>object(w)&&text(w.id)&&date(w.date)&&text(w.exercise)&&(typeof module!=='undefined'&&module.exports?require('./load-model'):root.MacroLoadModel).valid(w)&&['sets','reps','weight','duration','cal'].every(k=>number(w[k])))&&
       Array.isArray(x.weights)&&x.weights.every(w=>object(w)&&date(w.date)&&number(w.value))&&
       Array.isArray(x.foods)&&x.foods.every(f=>Array.isArray(f)&&text(f[0])&&text(f[1])&&[2,3,4,5].every(k=>number(f[k])))&&
-      (x.restaurantTools===undefined||(typeof module!=='undefined'&&module.exports?require('./restaurant-tools'):root.MacroRestaurantTools).valid(x.restaurantTools))&&(x.recipeTools===undefined||(typeof module!=='undefined'&&module.exports?require('./recipe-tools'):root.MacroRecipeTools).valid(x.recipeTools))&&(x.foodTools===undefined||(typeof module!=='undefined'&&module.exports?require('./food-tools'):root.MacroFoodTools).valid(x.foodTools))&&object(x.supplements)&&Object.entries(x.supplements).every(([d,a])=>date(d)&&Array.isArray(a)&&a.every(Number.isInteger))&&
+      (x.trainingTools===undefined||(typeof module!=='undefined'&&module.exports?require('./training-tools'):root.MacroTrainingTools).valid(x.trainingTools))&&(x.restaurantTools===undefined||(typeof module!=='undefined'&&module.exports?require('./restaurant-tools'):root.MacroRestaurantTools).valid(x.restaurantTools))&&(x.recipeTools===undefined||(typeof module!=='undefined'&&module.exports?require('./recipe-tools'):root.MacroRecipeTools).valid(x.recipeTools))&&(x.foodTools===undefined||(typeof module!=='undefined'&&module.exports?require('./food-tools'):root.MacroFoodTools).valid(x.foodTools))&&object(x.supplements)&&Object.entries(x.supplements).every(([d,a])=>date(d)&&Array.isArray(a)&&a.every(Number.isInteger))&&
       (x.training===undefined||training.validState(x.training))&&(x.upgrade===undefined||validUpgrade(x.upgrade,training))&&(x.complete===undefined||validComplete(x.complete,training));
     }catch{return false;}
   }
@@ -84,6 +84,7 @@
     if(raw!==null&&state.foodTools!==undefined&&storage.getItem(KEY+'_before_food_tools')===null)storage.setItem(KEY+'_before_food_tools',raw);
     if(raw!==null&&state.recipeTools!==undefined&&storage.getItem(KEY+'_before_recipe_tools')===null)storage.setItem(KEY+'_before_recipe_tools',raw);
     if(raw!==null&&state.restaurantTools!==undefined&&storage.getItem(KEY+'_before_restaurant_tools')===null)storage.setItem(KEY+'_before_restaurant_tools',raw);
+    if(raw!==null&&state.trainingTools!==undefined&&storage.getItem(KEY+'_before_training_tools')===null)storage.setItem(KEY+'_before_training_tools',raw);
     baseWrite(storage,state,training,options);
   }
   const HEALTH_MIGRATION=KEY+'_before_5_1';

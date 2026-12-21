@@ -33,7 +33,7 @@
    return {groups:result,unknown};
  }
  function predictor(workouts,exercise,target,today){
-   const points=workouts.filter(w=>w.exercise.toLowerCase()===exercise.toLowerCase()&&w.date<=today&&w.date>=U.shift(today,-90)&&w.weight>0&&w.sets>=1&&w.reps>=1&&w.reps<=10).map(w=>({date:w.date,value:w.weight*(1+w.reps/30)}));
+   const points=workouts.filter(w=>w.exercise.toLowerCase()===exercise.toLowerCase()&&w.date<=today&&w.date>=U.shift(today,-90)&&w.repUnit!=='minutes'&&!['assistance','band-level','bodyweight'].includes(w.loadConvention)&&w.weight>0&&w.sets>=1&&w.reps>=1&&w.reps<=10).map(w=>({date:w.date,value:w.weight*(1+w.reps/30)}));
    const fit=trend(points);if(!fit)return {message:'Need three dated loaded sessions spanning seven days, within 90 days, with 1–10 reps. Bodyweight and unknown added loads are excluded.'};
    const best=Math.max(...points.map(p=>p.value)),wait=(target-fit.last.value)/fit.slope;
    return {best,message:best>=target?'Estimated strength milestone already reached.':fit.slope>0&&wait>0&&wait<=180?`Trend estimate: ${U.shift(fit.last.date,Math.ceil(wait))}. Epley estimated 1RM; not a safe lifting prescription or guarantee.`:'No credible increasing trend within six months. Keep logging comparable sessions.'};
