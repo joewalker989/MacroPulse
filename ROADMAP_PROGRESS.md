@@ -132,4 +132,41 @@ Updated October 29, 2026. Numbers match the approved 100-item list. Items 1–7 
 - [ ] 99. Add sanitized connection diagnostics.
 - [ ] 100. Create private, selectable and revocable coach-review sharing.
 
+## Ideas from similar projects
+
+Added December 22, 2026 from a review of similar projects. Items 101–113 extend the original 100-item list and none has been started. They come from project pages and store listings, not from testing the apps. A keyword search of this repository found no existing implementation of them.
+
+- [ ] 101. Import workout history from Hevy and Strong — seen in Train Libre and Kilo; Gorivo and SparkyFitness support Hevy.
+- [ ] 102. Let users supply their own AI key for meal estimates — seen in Fud AI, Train Libre, Musclog and openCalory. Current AI code expects one server-side key (see items 19 and 39).
+- [ ] 103. Include a larger offline food catalog — openCalory advertises 130,000+ foods. Check data licensing and download size first.
+- [ ] 104. Share grocery lists and plans between household members — seen in KitchenPal, Ration and SparkyFitness. Household planning exists today, but not sharing between people.
+- [ ] 105. Add an optional fasting timer — seen in SparkyFitness, Fud AI and SoloForge.
+- [ ] 106. Add optional, private cycle tracking — seen in SparkyFitness and Musclog.
+- [ ] 107. Total daily caffeine — seen in Train Libre.
+- [ ] 108. Rank foods by protein per dollar using saved prices — seen in xakhundx/macropulse.
+- [ ] 109. Rank live nearby restaurant meals by how well they fit remaining targets — seen in FitMeals and MacroRadar. Extends items 31 and 34; needs a licensed restaurant directory.
+- [ ] 110. Let a user's own AI assistant read or log data with permission — SparkyFitness and bissbilanz offer an MCP server.
+- [ ] 111. Offer the app in more languages — Fud AI lists 19 and GymTrack lists 15.
+- [ ] 112. Record outdoor activities with GPS — seen in SparkyFitness; Kinetta shows routes and splits.
+- [ ] 113. Add optional challenges with friends — seen in Gorivo and Kinetta. Needs accounts and clear privacy controls.
+
+Features in similar projects that existing items already cover:
+
+| Feature | Existing items | Seen in |
+| --- | --- | --- |
+| Direct Apple Health connection | 8 | SparkyFitness, Fud AI, Train Libre, Tracked |
+| AI meal photos | 19 | Fud AI, Train Libre, Musclog, openCalory, Plate |
+| Apple Watch workout control | 60 | Tracked, SparkyFitness |
+| Health Connect, Garmin and Fitbit | 92–94 | SparkyFitness; Health Connect also in Fud AI and Train Libre |
+| Encrypted local data | 96 | Musclog |
+
+### Similar projects reviewed
+
+- **Food and training, open or source-available:** [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness), [wger](https://github.com/wger-project/wger), [Fud AI](https://github.com/apoorvdarshan/fud-ai), [Lyftr](https://github.com/Cawlumm/lyftr), [LiftCut Tracker](https://github.com/Townzc/liftcut-tracker), [SoloForge](https://github.com/kirilan/SoloForge), [Train Libre](https://github.com/rfivesix/train-libre), [Musclog](https://github.com/blopa/musclog-app), [Kilo](https://github.com/ShayanAbbas1/kilo), [FitForge](https://github.com/mnkkhan77/fitforge), [Kinetta](https://github.com/BenCBanks/kinetta)
+- **Similar web-app approach:** [openCalory](https://github.com/NathanP278/openCalory), [bissbilanz](https://github.com/OrellBuehler/bissbilanz), [RIR0](https://github.com/RayCrom2/RIR0), [GoldGains](https://github.com/ethan-goldstein/GoldGains), [FitX Tracker](https://github.com/Shravan742/fitx-tracker), [fuel](https://github.com/Bindles/fuel)
+- **Store apps:** [Tracked](https://apps.apple.com/us/app/tracked-workout-nutrition/id6450913418), [MacroFactor](https://macrofactor.com/workouts/), [Gorivo](https://apps.apple.com/us/app/gorivo-gym-calorie-tracker/id6813841445), [Plate](https://apps.apple.com/us/app/calorie-gym-tracker-plate/id6769229229), [GymTrack](https://play.google.com/store/apps/details?id=com.tdel.gymtrack)
+- **Restaurants:** [FitMeals](https://fitmeals.app/), [MacroRadar](https://www.macroradar.app/), [OpenMacro](https://github.com/SilverCrocus/OpenMacro)
+- **Pantry, recipes and planning:** [Ration](http://ration.mayutic.com/blog/macro-tracking-meal-planning-grocery), [Eat This Much](https://www.eatthismuch.com/), [KitchenPal](https://kitchenpalapp.com/en/), [Halfplate](https://github.com/ranajahanzaib/halfplate-meal-planner), [Mealie](https://github.com/mealie-recipes/mealie), [Tandoor](https://github.com/TandoorRecipes/recipes), [Grocy](https://github.com/grocy/grocy)
+- **Same name, nutrition tools:** [sijan-04/MacroPulse](https://github.com/sijan-04/MacroPulse), [xakhundx/macropulse](https://github.com/xakhundx/macropulse)
+
 External services, credentials, provider access, media licensing and device permissions remain dependencies wherever applicable. See RELEASE_9_2.md, INTEGRATION_SETUP.md and native/apple/README.md. Do not publish private health data or secrets to complete a checklist item.
