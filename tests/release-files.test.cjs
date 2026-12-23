@@ -1,0 +1,4 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),read=f=>fs.readFileSync(path.join(root,f),'utf8'),missing=urls=>urls.map(u=>u.split('?')[0].replace(/^\.\//,'')).filter(f=>f&&!fs.existsSync(path.join(root,f)));
+// One missing file rejects cache.addAll, so the service worker never installs and installed copies stop updating.
+test('every file cached by the service worker or loaded by the page exists',()=>{const list=read('sw.js').match(/const ASSETS=\[([\s\S]*?)\];/)[1],assets=[...list.matchAll(/["']([^"']+)["']/g)].map(m=>m[1]),scripts=[...read('index.html').matchAll(/<script src="([^"]+)"/g)].map(m=>m[1]);a.ok(assets.length>50);a.ok(scripts.length>20);a.deepEqual(missing(assets),[]);a.deepEqual(missing(scripts),[]);});

@@ -34,6 +34,33 @@
   if(quoted)throw Error('Unclosed CSV quote.');row.push(cell);if(row.some(Boolean))rows.push(row);return rows;
  }
  function parseCsv(input){const rows=csvRows(input),head=(rows.shift()||[]).map(x=>x.replace(/^\uFEFF/,'').trim());if(!['type','source','start','value','unit'].every(k=>head.includes(k)))throw Error('CSV needs type,source,start,end,value,unit columns. Download the example.');let skipped=0;const records=[];for(const row of rows){const raw=Object.fromEntries(head.map((k,i)=>[k,row[i]||''])),r=normalize(raw);if(r)records.push(r);else skipped++;}return {records,skipped};}
+ // Daily totals copied by the user's own iPhone Shortcut. Zero and blank mean "nothing returned":
+ // Apple gives the same empty result when permission is off, so neither may replace a saved total.
+ const SHORTCUT='Apple Health Shortcut';
+ function shortcutNumber(input){let v=input;if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(v))v=v.replaceAll(',','');else if(/^\d+,\d{1,2}$/.test(v))v=v.replace(',','.');return /^\d+(\.\d+)?$/.test(v)?Number(v):NaN;}
+ function localStamp(day,time){const d=new Date(day+'T'+time),o=-d.getTimezoneOffset(),two=n=>String(n).padStart(2,'0');return `${day}T${time}${o<0?'-':'+'}${two(Math.floor(Math.abs(o)/60))}:${two(Math.abs(o)%60)}`;}
+ function parseShortcut(input,today){
+  if(!text(input,2000)||!input.trim())throw Error('Nothing to read. Run the Shortcut first, then paste here.');
+  const names={steps:'steps',energy:'activeEnergy',weight:'weight'},spelled={steps:{'':'count',count:'count',steps:'count'},energy:{'':'kcal',kcal:'kcal',cal:'kcal',kj:'kJ'},weight:{lb:'lb',lbs:'lb',kg:'kg'}},values={};
+  for(const line of input.split(/\r?\n/)){const m=line.trim().match(/^(date|steps|energy|weight)\s*=\s*(.*)$/i);if(!m)continue;const k=m[1].toLowerCase();if(k in values)throw Error(`The pasted text has more than one ${k} line.`);values[k]=m[2].trim();}
+  if(!date(values.date))throw Error('No date found. The pasted text needs a line such as date=2026-12-22.');
+  if(today&&values.date>today)throw Error('The pasted date is in the future.');
+  const records=[],missing=[];
+  for(const k of Object.keys(names)){
+   const m=(values[k]||'').match(/^([\d.,]+)\s*([a-z]*)(?:\s+\2)?$/i);
+   if(!values[k]||!/\d/.test(values[k])){missing.push(k);continue;}
+   const value=m?shortcutNumber(m[1]):NaN;
+   if(!Number.isFinite(value))throw Error(`Could not read the ${k} number: ${values[k].slice(0,40)}`);
+   if(value===0){missing.push(k);continue;}
+   const unit=spelled[k][m[2].toLowerCase()];
+   if(!unit)throw Error(k==='weight'?'Add lb or kg after the weight in the Shortcut text.':`Unsupported ${k} unit: ${m[2].slice(0,20)}`);
+   const row=normalize({type:names[k],source:SHORTCUT,start:localStamp(values.date,'00:00:00'),end:localStamp(values.date,'23:59:59'),value,unit});
+   if(!row)throw Error(`The ${k} value is outside the supported range.`);records.push(row);
+  }
+  if(!records.length)throw Error('No totals found. Unlock the phone, check that Shortcuts may read Health, then run it again.');
+  return {date:values.date,records,missing};
+ }
+ function mergeDaily(existing,incoming){const same=(a,b)=>a.source===b.source&&a.type===b.type&&a.date===b.date,kept=existing.filter(x=>!incoming.some(r=>same(x,r))),merged=merge(kept,incoming);return {rows:merged.rows,replaced:existing.length-kept.length};}
  const appleTypes={HKQuantityTypeIdentifierBodyMass:'weight',HKQuantityTypeIdentifierStepCount:'steps',HKQuantityTypeIdentifierActiveEnergyBurned:'activeEnergy',HKQuantityTypeIdentifierHeartRate:'heartRate'};
  function appleRecord(attrs){let type=appleTypes[attrs.type],unit=attrs.unit,value=attrs.value;if(attrs.type==='HKCategoryTypeIdentifierSleepAnalysis'){if(!/^HKCategoryValueSleepAnalysisAsleep/.test(attrs.value))return null;type='sleep';unit='min';value=(Date.parse(isoStamp(attrs.endDate))-Date.parse(isoStamp(attrs.startDate)))/60000;}
   if(!type)return null;if(unit==='count/min')unit='bpm';return normalize({type,source:attrs.sourceName||'Apple Health',start:attrs.startDate,end:attrs.endDate,value,unit});}
@@ -93,6 +120,6 @@
   return {days:14,first,last,change,intake:Math.round(intake),expenditure:Math.round(expenditure)};
  }
  function programWeek(program,index){if(!Number.isInteger(index)||index<0||index>=program.weeks)throw Error('Choose a week in the saved block.');const deload=(index+1)%program.deloadEvery===0;return {week:index+1,deload,loadReview:deload?-10:program.increment*Math.floor(index/program.deloadEvery),days:program.days.map(d=>({...structuredClone(d),exercises:d.exercises.map(e=>({...structuredClone(e),sets:deload?Math.max(1,Math.ceil(e.sets/2)):e.sets}))}))};}
- const api={defaults,valid,date,shift,observation,normalize,appleRecord,merge,key,parseCsv,foodProduct,product,describe,recipeJson,mealPlan,adaptive,programWeek,nutrientKeys};
+ const api={defaults,valid,date,shift,observation,normalize,appleRecord,merge,key,parseCsv,SHORTCUT,parseShortcut,mergeDaily,foodProduct,product,describe,recipeJson,mealPlan,adaptive,programWeek,nutrientKeys};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MacroConnected=api;
 })(typeof window!=='undefined'?window:globalThis);
