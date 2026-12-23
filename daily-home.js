@@ -19,7 +19,7 @@ window.mountDailyHome=function({getState,today,escapeHTML:esc}){
  function expandAncestors(node){for(let p=node.parentElement;p&&p!==home;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;}
  home.addEventListener('toggle',e=>{const node=e.target;if(node.tagName!=='DETAILS'||!home.contains(node))return;if(node.dataset.dailyGroup){if(node.open)opened.add(node.dataset.dailyGroup);else opened.delete(node.dataset.dailyGroup);}if(node.open)expandAncestors(node);},true);
  function collapsePanel(panel){
-  if(panel.tagName==='DETAILS'||panel.id==='hydrationHub'||panel.id==='dailyNext'||panel===calorie||panel.closest('details')||panel.querySelector('#hydrationHub'))return;
+  if(panel.classList.contains('dash-card')||panel.tagName==='DETAILS'||panel.id==='hydrationHub'||panel.id==='dailyNext'||panel===calorie||panel.closest('details')||panel.querySelector('#hydrationHub'))return;
   const heading=panel.querySelector('h3,h2');if(!heading)return;const key=(panel.parentElement.id||'home')+':'+(panel.id||heading.textContent),wrapper=document.createElement('details'),summary=document.createElement('summary');
   wrapper.className='panel daily-secondary';wrapper.dataset.dailyGroup=key;wrapper.open=opened.has(key)||getState().complete?.preferences.homeView==='full';summary.textContent=heading.textContent.replace(/^\d+(?:\.\d+)*\s*·\s*/,'');wrapper.append(summary);panel.before(wrapper);wrapper.append(panel);
   // Cross-tool save/undo messages must remain visible when their introduction is collapsed.
@@ -44,5 +44,7 @@ window.mountDailyHome=function({getState,today,escapeHTML:esc}){
  }
  // This formerly expanded release-shortcut panel is secondary to the daily actions.
  if($('connectedShortcuts'))$('connectedShortcuts').open=false;
- render();return {render};
+ const dashboard=window.mountDashboard?.({getState,today,escapeHTML:esc});
+ function renderAll(){render();dashboard?.render();}
+ renderAll();return {render:renderAll};
 };
