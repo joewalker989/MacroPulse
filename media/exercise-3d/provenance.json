@@ -24,19 +24,19 @@
       "hold": false,
       "url": "media/exercise-3d/push-up.mp4",
       "poster": "media/exercise-3d/push-up.jpg",
-      "bytes": 52649,
+      "bytes": 82629,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/push-up.mp4",
-          "bytes": 52649,
-          "sha256": "9001328bc53d3defa108850529337f689882b57d0d0864a609706023fba5bb23"
+          "bytes": 82629,
+          "sha256": "7f4c7cd1372b038cb749bf90da24e7c13ee0771505f9815adf12344f886dfce4"
         },
         {
           "file": "media/exercise-3d/push-up.jpg",
-          "bytes": 18003,
-          "sha256": "2cdc6a4270b4ac6192d8745036bace387b3ae8ab8bfacb815a04e2f465df1349"
+          "bytes": 22313,
+          "sha256": "5b1f8059dc7363d0d9c9c73ae1f59af7cd0820914f662dfc53cc9fe8b626789a"
         }
       ]
     },
@@ -50,19 +50,19 @@
       "hold": false,
       "url": "media/exercise-3d/floor-press.mp4",
       "poster": "media/exercise-3d/floor-press.jpg",
-      "bytes": 50600,
+      "bytes": 63566,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/floor-press.mp4",
-          "bytes": 50600,
-          "sha256": "492e749ec44a6c14c7c11dd5de16bf46ff1ebbc3b76925b97ffa37ff59b2b23f"
+          "bytes": 63566,
+          "sha256": "c791a992d01d4f66cd6b15144db4dfc15a39d2396a40703af7a19f85ff1e6d88"
         },
         {
           "file": "media/exercise-3d/floor-press.jpg",
-          "bytes": 20499,
-          "sha256": "803980a484267ab31348e84497d0c336a66bcdd14f321056aa7772b22316612c"
+          "bytes": 25391,
+          "sha256": "9e06532224efa29c98c1470a6ba9bddc450a091cd7e60d1710b2d24f38f53aea"
         }
       ]
     },
@@ -76,19 +76,19 @@
       "hold": false,
       "url": "media/exercise-3d/bench-press.mp4",
       "poster": "media/exercise-3d/bench-press.jpg",
-      "bytes": 54134,
+      "bytes": 64418,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/bench-press.mp4",
-          "bytes": 54134,
-          "sha256": "028b2c327e4bb8abfb288c81090c285cbea6b318ef74452b7791daf474ce8872"
+          "bytes": 64418,
+          "sha256": "0fb446b79aad540ff51d8c74e3b554a47ec9c1fc89afe1122918e3a7ab9951d0"
         },
         {
           "file": "media/exercise-3d/bench-press.jpg",
-          "bytes": 20393,
-          "sha256": "0f0d7d642c6bc261b522d33d28481e763d82cbd757391651479baf6178616f99"
+          "bytes": 22673,
+          "sha256": "ab8caa5548a1ba71b5a821d46040dfdb4c73b994f7e95abe66bc6dc10be97bbe"
         }
       ]
     },
@@ -102,19 +102,19 @@
       "hold": false,
       "url": "media/exercise-3d/band-press.mp4",
       "poster": "media/exercise-3d/band-press.jpg",
-      "bytes": 48586,
+      "bytes": 61338,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/band-press.mp4",
-          "bytes": 48586,
-          "sha256": "41b3a74b38e9fd211c416b4c98597408561a3d772216392c94565576f1847b0a"
+          "bytes": 61338,
+          "sha256": "80c27c68106f3fc6073ec6a90d1677e3a6df984a179f30eaaa87c2cdedc1a3f4"
         },
         {
           "file": "media/exercise-3d/band-press.jpg",
-          "bytes": 17673,
-          "sha256": "93b1d82819f6540b837879bcd6631bb7dff410c4fe93bbc0890c3e8ebe4cedb3"
+          "bytes": 24812,
+          "sha256": "35fbc6ad96f24873755e3b6ac234dd64604c828866aaab0c23c6209e486d6e31"
         }
       ]
     },
@@ -128,19 +128,19 @@
       "hold": false,
       "url": "media/exercise-3d/band-row.mp4",
       "poster": "media/exercise-3d/band-row.jpg",
-      "bytes": 53186,
+      "bytes": 72261,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/band-row.mp4",
-          "bytes": 53186,
-          "sha256": "a2f36b5e5641f2e91c859f43151bf851fea9e6df70d4450ce0be45f4caf3ca9a"
+          "bytes": 72261,
+          "sha256": "a8009ba683fa877ab71d943fe2fdbd3ac0770444289f8287bf5996633824ba2d"
         },
         {
           "file": "media/exercise-3d/band-row.jpg",
-          "bytes": 20256,
-          "sha256": "8538cfc26aa9eb158ed00d779b6a31645db732d34763f2e23f97c5ed1a1b1965"
+          "bytes": 27638,
+          "sha256": "528843225f1204f08d827e50f504aa7ca90aa9718d6de5a12e61fc9780e72c49"
         }
       ]
     },
@@ -154,19 +154,19 @@
       "hold": false,
       "url": "media/exercise-3d/pull-up.mp4",
       "poster": "media/exercise-3d/pull-up.jpg",
-      "bytes": 72813,
+      "bytes": 76142,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/pull-up.mp4",
-          "bytes": 72813,
-          "sha256": "e1ec0424d87ab5c0e85dccf2ddd40a12c7d847cefbda9d1e1808cf758b87c5ac"
+          "bytes": 76142,
+          "sha256": "b4542653712a2aa3cf4e18b12868a5a26cc9d1207ff6ca781fb19e94b170f12e"
         },
         {
           "file": "media/exercise-3d/pull-up.jpg",
-          "bytes": 20587,
-          "sha256": "14027d0bd305257b31086a32af378f39296724c55ab168463f326674a17d0491"
+          "bytes": 22714,
+          "sha256": "998b6ca88d380ad29f15d2d97c2ab65b210e541e0e557a6d8e42ed13362c0e1f"
         }
       ]
     },
@@ -180,19 +180,19 @@
       "hold": false,
       "url": "media/exercise-3d/prone-pull.mp4",
       "poster": "media/exercise-3d/prone-pull.jpg",
-      "bytes": 37203,
+      "bytes": 64418,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/prone-pull.mp4",
-          "bytes": 37203,
-          "sha256": "2d49f8d4580f6932b8ebf935a18a03022e76424e251a3b88ada1886ea5b69a93"
+          "bytes": 64418,
+          "sha256": "29d6bae0813e96843eff5d26505a683681189bc7fa0c9f54d8d5acdd120bb95f"
         },
         {
           "file": "media/exercise-3d/prone-pull.jpg",
-          "bytes": 17985,
-          "sha256": "e187f0b4ada398fdec0816d861e6a87ccd5e68e3ab4119d92d5716db3c0ade7c"
+          "bytes": 25612,
+          "sha256": "8c71b273cc3815e883bd0c2c9c8bfbeff9b94154d3fa303acd55acaf12bde179"
         }
       ]
     },
@@ -206,19 +206,19 @@
       "hold": false,
       "url": "media/exercise-3d/squat.mp4",
       "poster": "media/exercise-3d/squat.jpg",
-      "bytes": 73220,
+      "bytes": 123215,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/squat.mp4",
-          "bytes": 73220,
-          "sha256": "06616ea04058921fc5912bdcd417630efedb014ddf029ad023a61b23f2b48fbb"
+          "bytes": 123215,
+          "sha256": "c5b85173b720619aa56db1d72c80ac5920bb0b90ca53494964982c775ab847e8"
         },
         {
           "file": "media/exercise-3d/squat.jpg",
-          "bytes": 15288,
-          "sha256": "94a2d9c2e8ac35f5d0687a5f879ed6a217c473ea29d458ed626e7cb34153a20c"
+          "bytes": 18028,
+          "sha256": "a2ecb4b54031d2797581933482ad830392dac4b2ca5cb5c667df038ec29c6a54"
         }
       ]
     },
@@ -232,19 +232,19 @@
       "hold": false,
       "url": "media/exercise-3d/barbell-squat.mp4",
       "poster": "media/exercise-3d/barbell-squat.jpg",
-      "bytes": 95914,
+      "bytes": 116427,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/barbell-squat.mp4",
-          "bytes": 95914,
-          "sha256": "bc964a9914f6f1bd4e61dbea4fe05a4aa18f543837a0ed8943d46e51a23a794e"
+          "bytes": 116427,
+          "sha256": "a521c7c230b8118f162b89fe6788d184a61bec77d086ce956cf0d1c399744fed"
         },
         {
           "file": "media/exercise-3d/barbell-squat.jpg",
-          "bytes": 24743,
-          "sha256": "a06e920558e5d86c79aab9e547132b7c5af785519f85b72e14ca93422ae6597c"
+          "bytes": 27691,
+          "sha256": "62cdc5c0fc9645a910b2200585c7ca763a21efc53c7b833f4fb6a417359c33dd"
         }
       ]
     },
@@ -258,19 +258,19 @@
       "hold": false,
       "url": "media/exercise-3d/lunge.mp4",
       "poster": "media/exercise-3d/lunge.jpg",
-      "bytes": 124112,
+      "bytes": 179778,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/lunge.mp4",
-          "bytes": 124112,
-          "sha256": "eb35602fec36399ec70fe2f9d1fb23ecfeb7b096ff6441cca4b5f855875d3171"
+          "bytes": 179778,
+          "sha256": "267e64b7e783f9c86dcf4c0b594982dc452826261466e0561a5f007b0027fbda"
         },
         {
           "file": "media/exercise-3d/lunge.jpg",
-          "bytes": 13538,
-          "sha256": "de586abf6f30aa23b5cfb6794692e8c417509da1d2386f61fc386bbeeac92466"
+          "bytes": 17329,
+          "sha256": "f9851ba8d1e6b467ca6f6e3d35380a697e0fc5241646e76401436d46549bacdf"
         }
       ]
     },
@@ -284,19 +284,19 @@
       "hold": false,
       "url": "media/exercise-3d/bridge.mp4",
       "poster": "media/exercise-3d/bridge.jpg",
-      "bytes": 54729,
+      "bytes": 72061,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/bridge.mp4",
-          "bytes": 54729,
-          "sha256": "8f4672b8421dc4092726fca56ff71819a571f42b7f725034ce4c11ed952dfb42"
+          "bytes": 72061,
+          "sha256": "bf427569e65e17c8383ee7c6bf7a392cfcc1204754532ba5a9ca0751f228a902"
         },
         {
           "file": "media/exercise-3d/bridge.jpg",
-          "bytes": 18922,
-          "sha256": "0fa0f7c273b9147701828ab191341e3b429ac6960ea51cf9de73479f133a3486"
+          "bytes": 25176,
+          "sha256": "52856b49a77d1d190951c10491fc74c231b6850bc389270fa5b9b4ca92f2d6b2"
         }
       ]
     },
@@ -310,19 +310,19 @@
       "hold": false,
       "url": "media/exercise-3d/rdl.mp4",
       "poster": "media/exercise-3d/rdl.jpg",
-      "bytes": 76699,
+      "bytes": 97588,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/rdl.mp4",
-          "bytes": 76699,
-          "sha256": "45cae7579b735456dee2d1e136ec80a3bc03dec2d26988f4f8e300ce947e5413"
+          "bytes": 97588,
+          "sha256": "3e4c3bab22d4a1e2dbcc7d3c1698a501d687edc7c107fe996afeaa0ca9272d08"
         },
         {
           "file": "media/exercise-3d/rdl.jpg",
-          "bytes": 15328,
-          "sha256": "6a97b7a14412f5f6ee2b1d7317da3efdda8a2a5774e1b4003ac3d2253e3d9bea"
+          "bytes": 17879,
+          "sha256": "136265f6179120c16dbd40fc65e26657c8c5f0e44c0ae1f488ff6d2ec0048817"
         }
       ]
     },
@@ -336,19 +336,19 @@
       "hold": false,
       "url": "media/exercise-3d/dead-bug.mp4",
       "poster": "media/exercise-3d/dead-bug.jpg",
-      "bytes": 100922,
+      "bytes": 158933,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/dead-bug.mp4",
-          "bytes": 100922,
-          "sha256": "d92feba98574943a81ad341a4b36d8ccb48597b73ade15f032733d65796520eb"
+          "bytes": 158933,
+          "sha256": "816239e101bdca3ae988670bcd532e0f89e3eb1cbcb7aa4ff52af44456bc2035"
         },
         {
           "file": "media/exercise-3d/dead-bug.jpg",
-          "bytes": 19259,
-          "sha256": "4f1dcf86eea67e4ce276c4254c39adca18e6925dc7407c0e68670a739e3dcfea"
+          "bytes": 25019,
+          "sha256": "be84e484257d74f9f82aa1d109e46d56b2ee1a2984331b50d39eb886259e5e2a"
         }
       ]
     },
@@ -362,19 +362,19 @@
       "hold": false,
       "url": "media/exercise-3d/crunch.mp4",
       "poster": "media/exercise-3d/crunch.jpg",
-      "bytes": 34065,
+      "bytes": 55487,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/crunch.mp4",
-          "bytes": 34065,
-          "sha256": "fcfe0e906f81f4fbf5540a92de9ffb21b46aa7256ac87e1d96072213eb903ad3"
+          "bytes": 55487,
+          "sha256": "65aac0d3543c14384eed06bda144913102a5e84bed9d7f3f7ec473d7accddc2b"
         },
         {
           "file": "media/exercise-3d/crunch.jpg",
-          "bytes": 18871,
-          "sha256": "1e147a977160399ab53ad9f0f0cefb00ca4f201e54ceb9efda3dd244de547b91"
+          "bytes": 24324,
+          "sha256": "e47bb987d58084cd120ce1e3f1445f680847fdd2cdb961cc064422e6e1dc8a0d"
         }
       ]
     },
@@ -388,19 +388,19 @@
       "hold": false,
       "url": "media/exercise-3d/march.mp4",
       "poster": "media/exercise-3d/march.jpg",
-      "bytes": 92761,
+      "bytes": 235386,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/march.mp4",
-          "bytes": 92761,
-          "sha256": "b52fc62523074305079f942a2485b4653395ee71ff6c65c2396afdd02b3aebc4"
+          "bytes": 235386,
+          "sha256": "5fad3a4428ed3acfa12949e985cd4281afac96120c63e44a41f82113de31adaf"
         },
         {
           "file": "media/exercise-3d/march.jpg",
-          "bytes": 13619,
-          "sha256": "58d3d9dd22aee8244f03adc0945cedf4a0bd9eb1c93b2fe25187636c43f7961b"
+          "bytes": 17382,
+          "sha256": "a72702dbf6271985f7582bceaee512ce255b49209f71f0be956d6322142b82e0"
         }
       ]
     },
@@ -414,19 +414,19 @@
       "hold": false,
       "url": "media/exercise-3d/bike.mp4",
       "poster": "media/exercise-3d/bike.jpg",
-      "bytes": 63596,
+      "bytes": 139025,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/bike.mp4",
-          "bytes": 63596,
-          "sha256": "a16ee255b558d6ade1af8a65a1c5c74f7b5e04bcff3010c14ea29c6d45dcce6c"
+          "bytes": 139025,
+          "sha256": "d30bea366c25ff614f843fe0d1b7fce2da803b9225c77711ef09f36ef895fb35"
         },
         {
           "file": "media/exercise-3d/bike.jpg",
-          "bytes": 19451,
-          "sha256": "ffc2b14f51de2c72b087d536bd88258097f6cd742b6983b8e3ff8c94cee80174"
+          "bytes": 27517,
+          "sha256": "5cc8c577afb0b8a3df8b384221c397767c5dc982528bf42cee7f52ac6d7ed751"
         }
       ]
     },
@@ -440,19 +440,19 @@
       "hold": false,
       "url": "media/exercise-3d/shoulder-press.mp4",
       "poster": "media/exercise-3d/shoulder-press.jpg",
-      "bytes": 57898,
+      "bytes": 58118,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/shoulder-press.mp4",
-          "bytes": 57898,
-          "sha256": "bb84e03e0b8b18a1f64497e673da3998708093f56769b7fc4a3ec6f693337d83"
+          "bytes": 58118,
+          "sha256": "cc1a21bf1fd163015fa3e2a51342c3337382ce81c6b52f3daefde6ecdb98d2df"
         },
         {
           "file": "media/exercise-3d/shoulder-press.jpg",
-          "bytes": 16360,
-          "sha256": "65b5a5cff244cc4685b493304bb351210a893202184009f4642e003c281d5cd3"
+          "bytes": 17696,
+          "sha256": "034d559a85528f8467c76bb252065f9f19d2d38c773781d63ab2a77f785b7184"
         }
       ]
     },
@@ -466,19 +466,19 @@
       "hold": false,
       "url": "media/exercise-3d/curl.mp4",
       "poster": "media/exercise-3d/curl.jpg",
-      "bytes": 54211,
+      "bytes": 83486,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/curl.mp4",
-          "bytes": 54211,
-          "sha256": "951e87ecead0e19d5efb92929d6a91b5ccce4d881218f9e98491ade422d112c2"
+          "bytes": 83486,
+          "sha256": "97874c82e8a45d973089ae3c7d6f61d8c7f5d540b4defd00afb53e217cddd2f8"
         },
         {
           "file": "media/exercise-3d/curl.jpg",
-          "bytes": 15029,
-          "sha256": "bc03adf144f3f2db760bb3b54b1d1eb220720f1bac692a4a28fd0a153e40e0f1"
+          "bytes": 19452,
+          "sha256": "4974cf2bee5f99babdaec6d9391d62eb54d0118e0b07f853cdbe1fc72e582a16"
         }
       ]
     },
@@ -492,19 +492,19 @@
       "hold": false,
       "url": "media/exercise-3d/calf-raise.mp4",
       "poster": "media/exercise-3d/calf-raise.jpg",
-      "bytes": 33319,
+      "bytes": 66226,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/calf-raise.mp4",
-          "bytes": 33319,
-          "sha256": "592cfeb1e26e465d9e1ea903288ccc58f583cbc1a8cd1e0cfad6a418e6eec210"
+          "bytes": 66226,
+          "sha256": "816fefbec862971310085554b36c7e4fcc3b1a734026c31cdacba365fdfb3551"
         },
         {
           "file": "media/exercise-3d/calf-raise.jpg",
-          "bytes": 13161,
-          "sha256": "7fb5950b01ef3a514669fa38b89c5b762fed1d151f84dbeedd606539c07a71df"
+          "bytes": 17121,
+          "sha256": "0352c680f30185c11c8a2acf87718dbc97882723a447225f9fafdf267f8cf134"
         }
       ]
     },
@@ -518,19 +518,19 @@
       "hold": true,
       "url": "media/exercise-3d/plank.mp4",
       "poster": "media/exercise-3d/plank.jpg",
-      "bytes": 14962,
+      "bytes": 20557,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/plank.mp4",
-          "bytes": 14962,
-          "sha256": "53fde706bb739b4fae7558ecefab901623626fd5e2a0babab4115b4cabcea70d"
+          "bytes": 20557,
+          "sha256": "56f49c3f2b6d3d46857133ff4c99cb0a874713bd86683e4b60cd713955354711"
         },
         {
           "file": "media/exercise-3d/plank.jpg",
-          "bytes": 18849,
-          "sha256": "878e96b0dfddedefc8bd2d801afa7b2c769a61479a6fba6c353186e09c1878ac"
+          "bytes": 24386,
+          "sha256": "0843669997f8fd27cab5b4c843c26ab8896f8f4547d5d04d7e9470bb6e9148c3"
         }
       ]
     },
@@ -544,19 +544,19 @@
       "hold": false,
       "url": "media/exercise-3d/leg-raise.mp4",
       "poster": "media/exercise-3d/leg-raise.jpg",
-      "bytes": 55787,
+      "bytes": 79159,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/leg-raise.mp4",
-          "bytes": 55787,
-          "sha256": "9df5f8efdf91b24e471eb98ef66ee940845fa42ff126c77ce1244116d5df387b"
+          "bytes": 79159,
+          "sha256": "71a5a46af4c182d33e429c4f5248ea16f09f4d2184102533c2daf74edc53dec1"
         },
         {
           "file": "media/exercise-3d/leg-raise.jpg",
-          "bytes": 18478,
-          "sha256": "6c3b1463bae9762d8f20207e6b812cd83edac1261a15a58aea190c836ca9508b"
+          "bytes": 22675,
+          "sha256": "d4b111df760bb7311a689763d690e9d510a67925136b11cbc909b1117276c12a"
         }
       ]
     },
@@ -570,19 +570,19 @@
       "hold": false,
       "url": "media/exercise-3d/band-curl.mp4",
       "poster": "media/exercise-3d/band-curl.jpg",
-      "bytes": 60889,
+      "bytes": 99001,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/band-curl.mp4",
-          "bytes": 60889,
-          "sha256": "20e564f89a13ae1515526b8d2c3baf2a2f7f7b8e0c31c8358af25a16e904040f"
+          "bytes": 99001,
+          "sha256": "be95470e455571b3df8c15418d8852a11be2dd0734e775d014214b77562a5877"
         },
         {
           "file": "media/exercise-3d/band-curl.jpg",
-          "bytes": 17025,
-          "sha256": "752d56e6df45068ab020357111fe6bc25b5cadd61b1277d8129256099f1b5b23"
+          "bytes": 24204,
+          "sha256": "599d7e381ee32242530a2f2344c984c4cf0b8fe20cfea5758611d0be39136f24"
         }
       ]
     },
@@ -596,26 +596,26 @@
       "hold": false,
       "url": "media/exercise-3d/band-squat.mp4",
       "poster": "media/exercise-3d/band-squat.jpg",
-      "bytes": 68217,
+      "bytes": 108827,
       "source": "https://github.com/mortensams/freefitness/tree/ea3a60130fdcfb3c4771e44d09f84ebab4ee9bae",
       "creditURL": "https://download.makehumancommunity.org/about/license.html",
       "files": [
         {
           "file": "media/exercise-3d/band-squat.mp4",
-          "bytes": 68217,
-          "sha256": "60570091f3047f320364c791e42faa2f3b6cef8907d373774f6358c5346343ab"
+          "bytes": 108827,
+          "sha256": "c974dc1d7f1f4fe1ece09047c7af5f3fe4e8e9aa93d4b93a87ffe61a9ca0c1c7"
         },
         {
           "file": "media/exercise-3d/band-squat.jpg",
-          "bytes": 15690,
-          "sha256": "ec205ce8ab4785a860c361dd2a1c7d7ab41ae5cb45bb27f851e1370ac7eda942"
+          "bytes": 21205,
+          "sha256": "253563aba63651fa02f9762448af391bbbbfaac9968d8a3ac8355b93896ebbbd"
         }
       ]
     }
   ],
   "rendererHashes": {
-    "scene.mjs": "fd00d7975b7d2285532f3ae0e66a902a4cd7dc6799654bf97b931b0fa96d41e7",
-    "render.cjs": "11b56876d82f9ca3acf9a4416056e76553e543a71b6b34fdc5264b67b3d12c5f",
+    "scene.mjs": "3da09361159a9ea054851b2ae7be5648e5a99a7f2f794322c9c6d23fdb7de0cd",
+    "render.cjs": "6e766431454e8a89412e7dcc68fcaed16f909ff4cc60d259bbe9c63fd668cb60",
     "update-manifest.cjs": "ec7882f5197e57e4f9355e9e38a0423b386b169061d3f1f0548257684d507242"
   }
 }

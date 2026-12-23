@@ -6,9 +6,11 @@ The neutral MakeHuman model comes from the pinned OpenGym3D ZIP recorded in `med
 
 Motion rules:
 
-- Leg raise: 15–80° hip flexion with a small fixed knee bend and a fixed supine trunk, six seconds per cycle.
-- Dead bug: six seconds extending/returning the left leg and right arm, then six seconds on the opposite side; fixed supine trunk, with knee extension during the lowering phase.
-- Band row: fixed upright trunk and feet; elbow flexion and shoulder extension pull a band from a fixed anchor toward the ribs. Tubing endpoints follow the wrist joints.
+- Contacts come first. Feet, hands, benches, bars and bands are placed, then two-bone inverse kinematics finds the knees and elbows. Nothing should float above or sink into the floor, mat or bench.
+- Squats, hinges and presses tilt the trunk at the hips. Only the crunch flexes the spine.
+- Hands close round what they hold. Forearm roll is shared along the forearm so wrists do not collapse.
+- Dead bug and lunge do one side for six seconds, then the other. March and bike run at their own steady pace and loop cleanly.
+- Training clothes are painted by the material from each vertex's bind-pose position; the source mesh is unchanged.
 - Cosine interpolation provides zero velocity at the endpoints. No generated pose is marketed as a qualified form review or used to assess a user's movement.
 
 Install the root project's test dependencies and Chromium first, then run `npm install` and `npm run render` in this folder. Windows can use the optional pinned encoder; on other platforms set `FFMPEG_PATH` to a compatible FFmpeg executable. Rendering uses local Chromium, Three.js and FFmpeg. No network is used during rendering.
