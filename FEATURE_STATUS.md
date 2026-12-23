@@ -1,3 +1,7 @@
+# MacroPulse 10.1 — Apple Health daily totals by Shortcut
+
+A user-built iPhone Shortcut copies one day's steps, active energy and weight; Progress has a paste, preview and save step with setup instructions. Running it again for a day replaces that day's earlier Shortcut totals. Blank or zero totals are skipped. This is a manual step, not automatic sync, and does not cover sleep, heart rate or workouts. The Shortcut itself still needs acceptance on a physical iPhone. Roadmap item 8, the signed native connection, remains deferred. Older releases follow.
+
 # MacroPulse 9.9 — sourced restaurant and order review
 
 Items **31–38 and 40** include sourced local radius filtering, private/temporary areas, offline cities, source/location/price/allergen visibility, reviewed customizations, complete combinations and exact usual orders. No live global directory or address-geocoding API is integrated; travel can use explicit external Maps search and user-checked locations. AI menu-photo item 39 remains pending actual activation. See [RELEASE_9_9.md](RELEASE_9_9.md) and [GEOGRAPHIC_DATA_NOTICE.md](GEOGRAPHIC_DATA_NOTICE.md). Full-list execution continues; older releases follow.
