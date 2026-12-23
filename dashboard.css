@@ -6,7 +6,7 @@
  .app>.header{width:208px}
  .brand{font-size:22px}.header .brand .muted{display:block;letter-spacing:0;font-weight:500}
  .header #settingsBtn{padding:8px 10px}
- .nav{top:0;right:auto;bottom:0;width:208px;border-top:0;border-right:1px solid #255045;justify-content:flex-start;padding:164px 12px 12px;overflow-y:auto}
+ .nav{top:0;right:auto;bottom:0;width:208px;border-top:0;border-right:1px solid #255045;justify-content:flex-start;padding:112px 12px 12px;overflow-y:auto}
  .nav-inner{flex-direction:column;gap:4px}
  .nav button{flex:none;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;font-size:14px;text-align:left}
  .nav button span{font-size:17px;width:22px;text-align:center}
