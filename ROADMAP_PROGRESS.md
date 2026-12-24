@@ -108,16 +108,16 @@ Updated October 29, 2026. Numbers match the approved 100-item list. Items 1–7 
 
 ## Hydration and supplements
 
-- [ ] 81. Allow user-defined hydration schedules by day.
-- [ ] 82. Show progress against a chosen drinking schedule.
-- [ ] 83. Make beverage-counting rules explicit.
-- [ ] 84. Track bottle fill levels and refills.
-- [ ] 85. Add actionable native hydration notifications.
-- [ ] 86. Store exact supplement product labels.
-- [ ] 87. Log supplement amount and time.
-- [ ] 88. Total overlapping labeled ingredients across products.
-- [ ] 89. Date supplement evidence reviews.
-- [ ] 90. Export a selected supplement review sheet.
+- [x] 81. Allow user-defined hydration schedules by day.
+- [x] 82. Show progress against a chosen drinking schedule.
+- [x] 83. Make beverage-counting rules explicit.
+- [x] 84. Track bottle fill levels and refills.
+- [x] 85. Add actionable native hydration notifications.
+- [x] 86. Store exact supplement product labels.
+- [x] 87. Log supplement amount and time.
+- [x] 88. Total overlapping labeled ingredients across products.
+- [x] 89. Date supplement evidence reviews.
+- [x] 90. Export a selected supplement review sheet.
 
 ## Connections and ownership
 
@@ -125,11 +125,11 @@ Updated October 29, 2026. Numbers match the approved 100-item list. Items 1–7 
 - [ ] 92. Build Android Health Connect support.
 - [ ] 93. Add an authorized Garmin connection.
 - [ ] 94. Implement current Fitbit/Google Health access.
-- [ ] 95. Create one guided app-and-photo backup/restore workflow.
-- [ ] 96. Offer genuine local-data encryption.
-- [ ] 97. Support safe encryption-key changes.
-- [ ] 98. Make sync conflicts readable without raw JSON.
-- [ ] 99. Add sanitized connection diagnostics.
-- [ ] 100. Create private, selectable and revocable coach-review sharing.
+- [x] 95. Create one guided app-and-photo backup/restore workflow.
+- [x] 96. Offer genuine local-data encryption.
+- [x] 97. Support safe encryption-key changes.
+- [x] 98. Make sync conflicts readable without raw JSON.
+- [x] 99. Add sanitized connection diagnostics.
+- [x] 100. Create private, selectable and revocable coach-review sharing.
 
 External services, credentials, provider access, media licensing and device permissions remain dependencies wherever applicable. See RELEASE_9_2.md, INTEGRATION_SETUP.md and native/apple/README.md. Do not publish private health data or secrets to complete a checklist item.

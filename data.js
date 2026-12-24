@@ -19,10 +19,11 @@
   }
   function validUpgrade(u,training){
     if(!object(u)||u.version!==1)return false;
-    const arrays=['water','habits','checks','measurements','feedback','schedule','mealPlan','grocery','reviews'];
+    const arrays=['water','habits','checks','measurements','feedback','schedule','mealPlan','grocery','reviews','hydrationSchedule'];
     if(arrays.some(k=>!Array.isArray(u[k])||u[k].some(x=>!object(x))))return false;
     return number(u.waterGoal)&&u.waterGoal>0&&
       u.water.every(x=>text(x.id)&&date(x.date)&&number(x.ml)&&x.ml>0)&&
+      u.hydrationSchedule.every(x=>text(x.id)&&number(x.dayOfWeek)&&x.dayOfWeek>=0&&x.dayOfWeek<7&&number(x.goal)&&x.goal>0&&x.goal<=10000)&&
       u.habits.every(x=>text(x.id)&&text(x.name)&&x.name.trim())&&
       u.checks.every(x=>text(x.habitId)&&date(x.date))&&
       u.measurements.every(x=>text(x.id)&&date(x.date)&&number(x.waist)&&x.waist>0&&text(x.note))&&
@@ -32,7 +33,7 @@
       u.grocery.every(x=>text(x.id)&&text(x.name)&&text(x.serving)&&number(x.qty)&&typeof x.checked==='boolean')&&
       u.reviews.every(x=>text(x.id)&&date(x.date)&&text(x.exercise)&&text(x.note)&&Array.isArray(x.checks)&&x.checks.every(text));
   }
-  function defaults(){return {version:1,waterGoal:2000,water:[],habits:[],checks:[],measurements:[],feedback:[],schedule:[],mealPlan:[],grocery:[],reviews:[]};}
+  function defaults(){return {version:1,waterGoal:2000,water:[],hydrationSchedule:[],habits:[],checks:[],measurements:[],feedback:[],schedule:[],mealPlan:[],grocery:[],reviews:[]};}
   function completeDefaults(){return {version:1,goals:[],limitations:[],mealTemplates:[],workoutTemplates:[],restaurants:[],nutrients:[],routineArchive:[],preferences:{largeText:false,highContrast:false,reducedMotion:false,startPage:'home'}};}
   function validComplete(c,training){
     try{
@@ -64,12 +65,65 @@
   }
   const FIVE_MIGRATION=KEY+'_before_five';
   const baseValid=valid,baseWrite=write;
+  function supplementsValid(s){
+    if(!object(s))return false;
+    if(s.products!==undefined||s.intakes!==undefined){
+      if(!Array.isArray(s.products)||!Array.isArray(s.intakes))return false;
+      for(const p of s.products){
+        if(!object(p)||!text(p.id)||!text(p.name)||!p.name.trim())return false;
+        if(p.brand!==undefined&&!text(p.brand))return false;
+        if(p.serving!==undefined&&!text(p.serving))return false;
+        if(Array.isArray(p.ingredients)){
+          for(const ing of p.ingredients){
+            if(!object(ing)||!text(ing.name)||!ing.name.trim())return false;
+            if(ing.amount!==undefined&&!text(ing.amount))return false;
+            if(ing.dailyValue!==undefined&&(!number(ing.dailyValue)||ing.dailyValue<0||ing.dailyValue>1000))return false;
+          }
+        }
+        if(p.evidenceReviewed!==undefined&&!date(p.evidenceReviewed))return false;
+        if(p.notes!==undefined&&!text(p.notes))return false;
+        if(p.source!==undefined&&!text(p.source))return false;
+      }
+      for(const i of s.intakes){
+        if(!object(i)||!text(i.id)||!text(i.productId)||!date(i.date)||!number(i.servings)||i.servings<=0)return false;
+        if(i.time!==undefined&&!text(i.time))return false;
+        if(i.notes!==undefined&&!text(i.notes))return false;
+      }
+      return true;
+    }
+    return Object.entries(s).every(([k,v])=>date(k)&&Array.isArray(v)&&v.every(Number.isInteger));
+  }
   function fiveValid(x,training){
     const F=typeof module!=='undefined'&&module.exports?require('./five.js'):root.MacroFive;
     const H=typeof module!=='undefined'&&module.exports?require('./health.js'):root.MacroHealth;
     const S=typeof module!=='undefined'&&module.exports?require('./six.js'):root.MacroSix;const N=typeof module!=='undefined'&&module.exports?require('./seven.js'):root.MacroSeven;
     const C=typeof module!=='undefined'&&module.exports?require('./connected.js'):root.MacroConnected;const P=typeof module!=='undefined'&&module.exports?require('./plus.js'):root.MacroPlus;
-    return baseValid(x,training)&&(x.five===undefined||!!F&&F.valid(x.five))&&(x.health===undefined||!!H&&H.valid(x.health))&&(x.six===undefined||!!S&&S.valid(x.six))&&(x.seven===undefined||!!N&&N.valid(x.seven))&&(x.connected===undefined||!!C&&C.valid(x.connected))&&(x.plus===undefined||!!P&&P.valid(x.plus));
+    const Su=typeof module!=='undefined'&&module.exports?require('./supplements.js'):root.MacroSupplements;
+    const Se=typeof module!=='undefined'&&module.exports?require('./security-sharing.js'):root.MacroSecurity;
+    return baseValid(x,training)&&(x.five===undefined||!!F&&F.valid(x.five))&&(x.health===undefined||!!H&&H.valid(x.health))&&(x.six===undefined||!!S&&S.valid(x.six))&&(x.seven===undefined||!!N&&N.valid(x.seven))&&(x.connected===undefined||!!C&&C.valid(x.connected))&&(x.plus===undefined||!!P&&P.valid(x.plus))&&(x.supplements===undefined||(!!Su&&supplementsValid(x.supplements)))&&(x.security===undefined||(!!Se&&securityValid(x.security)));
+  }
+  function securityValid(s){
+    if(!s)return true;
+    if(!object(s))return false;
+    if(s.shareableReviews!==undefined){
+      if(!Array.isArray(s.shareableReviews))return false;
+      for(const r of s.shareableReviews){
+        if(!object(r)||!text(r.id,80)||!r.id||!text(r.code,32)||!r.code||!/^[A-Z0-9]{4,8}$/.test(r.code)||!text(r.created,20)||r.expiresAt===undefined||!date(r.expiresAt)||!text(r.coachEmail,120))return false;
+      }
+    }
+    if(s.reviewShares!==undefined){
+      if(!Array.isArray(s.reviewShares))return false;
+      for(const r of s.reviewShares){
+        if(!object(r)||!text(r.id,80)||!r.id||!text(r.reviewerId,80)||!text(r.coachId,80)||!date(r.createdAt)||!date(r.expiresAt)||!text(r.status,'approved|revoked'))return false;
+      }
+    }
+    return true;
+  }
+  function securityWrite(storage,state,training,options){
+    if(!fiveValid(state,training))throw Error('Invalid or future app data. Original data preserved.');
+    const raw=storage.getItem(KEY);
+    if(raw!==null&&state.security!==undefined&&storage.getItem(KEY+'_before_security')===null)storage.setItem(KEY+'_before_security',raw);
+    baseWrite(storage,state,training,options);
   }
   function fiveWrite(storage,state,training,options){
     if(!fiveValid(state,training))throw Error('Invalid or future app data. Original data preserved.');
@@ -80,6 +134,7 @@
     if(raw!==null&&state.health!==undefined&&storage.getItem(HEALTH_MIGRATION)===null)storage.setItem(HEALTH_MIGRATION,raw);
     if(raw!==null&&state.six!==undefined&&storage.getItem(SIX_MIGRATION)===null)storage.setItem(SIX_MIGRATION,raw);
     if(raw!==null&&state.seven!==undefined&&storage.getItem(SEVEN_MIGRATION)===null)storage.setItem(SEVEN_MIGRATION,raw);
+    if(raw!==null&&state.security!==undefined&&storage.getItem(KEY+'_before_security')===null)storage.setItem(KEY+'_before_security',raw);
     if(raw!==null&&(state.five?.active?.timer||state.five?.sessions.some(s=>s.timer)||state.complete?.visitedMenus)&&storage.getItem(CLOCK_MIGRATION)===null)storage.setItem(CLOCK_MIGRATION,raw);
     if(raw!==null&&state.foodTools!==undefined&&storage.getItem(KEY+'_before_food_tools')===null)storage.setItem(KEY+'_before_food_tools',raw);
     if(raw!==null&&state.recipeTools!==undefined&&storage.getItem(KEY+'_before_recipe_tools')===null)storage.setItem(KEY+'_before_recipe_tools',raw);
@@ -92,6 +147,6 @@
   const SEVEN_MIGRATION=KEY+'_before_7';
   const CLOCK_MIGRATION=KEY+'_before_7_1';
   const CONNECTED_MIGRATION=KEY+'_before_8';
-  const api={KEY,RECOVERY,MIGRATION,COMPLETE_MIGRATION,FIVE_MIGRATION,HEALTH_MIGRATION,SIX_MIGRATION,SEVEN_MIGRATION,CLOCK_MIGRATION,CONNECTED_MIGRATION,valid:fiveValid,validUpgrade,defaults,completeDefaults,validComplete,write:fiveWrite,date};
+  const api={KEY,RECOVERY,MIGRATION,COMPLETE_MIGRATION,FIVE_MIGRATION,HEALTH_MIGRATION,SIX_MIGRATION,SEVEN_MIGRATION,CLOCK_MIGRATION,CONNECTED_MIGRATION,valid:fiveValid,securityTo5Valid:securityValid,securityWrite,validUpgrade,defaults,completeDefaults,validComplete,write:fiveWrite,date};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.MacroData=api;
 })(typeof window!=='undefined'?window:globalThis);
